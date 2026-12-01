@@ -3,91 +3,98 @@
 lockfile_version = 3
 
 [[tools."aqua:zizmorcore/zizmor"]]
-version = "1.32.0"
+version = "1.33.1"
 backend = "aqua:zizmorcore/zizmor"
-specifiers = ["1.32.0"]
+specifiers = ["1.33.1"]
 
 [tools."aqua:zizmorcore/zizmor"."platforms.linux-arm64"]
-checksum = "sha256:cb152b207f815116d7fa1c1ee4614f61578803351395052908095e79adfd9fd0"
-url = "https://github.com/zizmorcore/zizmor/releases/download/v1.32.0/zizmor-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/703541931"
+checksum = "sha256:aa487c792a7cbbe86e4f8dccd3b66de33b3b51813c090aaa0842d7ea08a3fc35"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655950"
 provenance = "github-attestations"
 
 [tools."aqua:zizmorcore/zizmor"."platforms.linux-arm64-musl"]
-checksum = "sha256:cb152b207f815116d7fa1c1ee4614f61578803351395052908095e79adfd9fd0"
-url = "https://github.com/zizmorcore/zizmor/releases/download/v1.32.0/zizmor-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/703541931"
+checksum = "sha256:aa487c792a7cbbe86e4f8dccd3b66de33b3b51813c090aaa0842d7ea08a3fc35"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655950"
 provenance = "github-attestations"
 
 [tools."aqua:zizmorcore/zizmor"."platforms.linux-x64"]
-checksum = "sha256:bb110cc765eca9cd7efb2e284a956be5974c60027b0970f16397d86208a9957b"
-url = "https://github.com/zizmorcore/zizmor/releases/download/v1.32.0/zizmor-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/703541932"
+checksum = "sha256:3e6a301c7a820a2501915f5a9de8c0486da82bdec7965f068477538a98743d43"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655958"
 provenance = "github-attestations"
 
 [tools."aqua:zizmorcore/zizmor"."platforms.linux-x64-musl"]
-checksum = "sha256:bb110cc765eca9cd7efb2e284a956be5974c60027b0970f16397d86208a9957b"
-url = "https://github.com/zizmorcore/zizmor/releases/download/v1.32.0/zizmor-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/703541932"
+checksum = "sha256:3e6a301c7a820a2501915f5a9de8c0486da82bdec7965f068477538a98743d43"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655958"
 provenance = "github-attestations"
 
 [tools."aqua:zizmorcore/zizmor"."platforms.macos-arm64"]
-checksum = "sha256:6efed18c4539a663fd3c851a2be9533fd8456c4e646d9416206da059154a0d3c"
-url = "https://github.com/zizmorcore/zizmor/releases/download/v1.32.0/zizmor-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/703541933"
+checksum = "sha256:68516d45723aac36e9c87c47d56e8418009fcb919c6ceb44514d85b9d0c1c011"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655957"
 provenance = "github-attestations"
 
 [tools."aqua:zizmorcore/zizmor"."platforms.macos-x64"]
-checksum = "sha256:6983143c719ada6845a69cc4dd2bacc215f971662fecd8bbd2678388e5ce5969"
-url = "https://github.com/zizmorcore/zizmor/releases/download/v1.32.0/zizmor-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/703541930"
+checksum = "sha256:8b609d38243c6dd6ddd29bf93d02d886eb507383fe4735b1cde73e66e4de4f29"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655956"
 provenance = "github-attestations"
 
 [tools."aqua:zizmorcore/zizmor"."platforms.windows-x64"]
-checksum = "sha256:d284a16e09d9df4ce2c000357e7b59bd531be093bea5718a1ce225b449b59d49"
-url = "https://github.com/zizmorcore/zizmor/releases/download/v1.32.0/zizmor-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/703541929"
+checksum = "sha256:f02ebeedf651da468b4de19d31f0609050af74e11be41dc46d82e355cf44f68b"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655954"
 provenance = "github-attestations"
 
 [[tools."github:Pagefind/pagefind"]]
-version = "1.4.0"
+version = "1.6.0"
 backend = "github:Pagefind/pagefind"
-specifiers = ["1.4.0"]
+specifiers = ["v1.6.0"]
 
 [tools."github:Pagefind/pagefind"."platforms.linux-arm64"]
-checksum = "sha256:bff145bda01fbe079f67d68efaee602a44211b79ea45ed98c15d212f064de2ed"
-url = "https://github.com/Pagefind/pagefind/releases/download/v1.4.0/pagefind-v1.4.0-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/Pagefind/pagefind/releases/assets/288339470"
+checksum = "sha256:ad286f25e3109a2c6c740bb46998f75e1eae93df41f64c4699f0c2bc8db101ce"
+checksum_source = "mise-versions"
+url = "https://github.com/Pagefind/pagefind/releases/download/v1.6.0/pagefind-v1.6.0-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/Pagefind/pagefind/releases/assets/698133506"
 
 [tools."github:Pagefind/pagefind"."platforms.linux-arm64-musl"]
-checksum = "sha256:bff145bda01fbe079f67d68efaee602a44211b79ea45ed98c15d212f064de2ed"
-url = "https://github.com/Pagefind/pagefind/releases/download/v1.4.0/pagefind-v1.4.0-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/Pagefind/pagefind/releases/assets/288339470"
+checksum = "sha256:ad286f25e3109a2c6c740bb46998f75e1eae93df41f64c4699f0c2bc8db101ce"
+checksum_source = "mise-versions"
+url = "https://github.com/Pagefind/pagefind/releases/download/v1.6.0/pagefind-v1.6.0-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/Pagefind/pagefind/releases/assets/698133506"
 
 [tools."github:Pagefind/pagefind"."platforms.linux-x64"]
-checksum = "sha256:8737736d3450c3e0a497233324716e95e4d0119c4aacac9361f339968b24dc79"
-url = "https://github.com/Pagefind/pagefind/releases/download/v1.4.0/pagefind-v1.4.0-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/Pagefind/pagefind/releases/assets/288339787"
+checksum = "sha256:004d40c9a644c995dadc42b8031196c6f17e7a6dacf9a6c15c63286dd6ead5f2"
+checksum_source = "mise-versions"
+url = "https://github.com/Pagefind/pagefind/releases/download/v1.6.0/pagefind-v1.6.0-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/Pagefind/pagefind/releases/assets/698133503"
 
 [tools."github:Pagefind/pagefind"."platforms.linux-x64-musl"]
-checksum = "sha256:8737736d3450c3e0a497233324716e95e4d0119c4aacac9361f339968b24dc79"
-url = "https://github.com/Pagefind/pagefind/releases/download/v1.4.0/pagefind-v1.4.0-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/Pagefind/pagefind/releases/assets/288339787"
+checksum = "sha256:004d40c9a644c995dadc42b8031196c6f17e7a6dacf9a6c15c63286dd6ead5f2"
+checksum_source = "mise-versions"
+url = "https://github.com/Pagefind/pagefind/releases/download/v1.6.0/pagefind-v1.6.0-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/Pagefind/pagefind/releases/assets/698133503"
 
 [tools."github:Pagefind/pagefind"."platforms.macos-arm64"]
-checksum = "sha256:647fa1da25fefeb24348ed09cccfcbcdd1dcab75c83e146c9f50336a78efb290"
-url = "https://github.com/Pagefind/pagefind/releases/download/v1.4.0/pagefind-v1.4.0-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/Pagefind/pagefind/releases/assets/288339303"
+checksum = "sha256:43f17bec7ad55947f06c8f9689a1ac2c5d1ea7c96294bceaa3cc4e7152c1cf55"
+checksum_source = "mise-versions"
+url = "https://github.com/Pagefind/pagefind/releases/download/v1.6.0/pagefind-v1.6.0-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/Pagefind/pagefind/releases/assets/698133508"
 
 [tools."github:Pagefind/pagefind"."platforms.macos-x64"]
-checksum = "sha256:76aac3acd6f5c1e0d09c3943a4720ce74de7c2ffa17d6697f55ce218eea22402"
-url = "https://github.com/Pagefind/pagefind/releases/download/v1.4.0/pagefind-v1.4.0-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/Pagefind/pagefind/releases/assets/288339569"
+checksum = "sha256:2459b1ab8b5d27375a4aedf856f1d6060e5508d18a769238d672c07eaca2fe96"
+checksum_source = "mise-versions"
+url = "https://github.com/Pagefind/pagefind/releases/download/v1.6.0/pagefind-v1.6.0-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/Pagefind/pagefind/releases/assets/698133511"
 
 [tools."github:Pagefind/pagefind"."platforms.windows-x64"]
-checksum = "sha256:2cd20a6d2a9f69a9d340471b1cd4decdf2e8731e2c01d4a8b4d328e23ffd4dbb"
-url = "https://github.com/Pagefind/pagefind/releases/download/v1.4.0/pagefind-v1.4.0-x86_64-pc-windows-msvc.tar.gz"
-url_api = "https://api.github.com/repos/Pagefind/pagefind/releases/assets/288339735"
+checksum = "sha256:11fc76e8efec23bae11b7100fbf596438b59cc6da2097cf63f3a8ced3802f270"
+checksum_source = "mise-versions"
+url = "https://github.com/Pagefind/pagefind/releases/download/v1.6.0/pagefind-v1.6.0-x86_64-pc-windows-msvc.tar.gz"
+url_api = "https://api.github.com/repos/Pagefind/pagefind/releases/assets/698133507"
 
 [[tools."github:wjdp/htmltest"]]
 version = "0.17.0"
@@ -163,9 +170,9 @@ checksum = "sha256:178ab98950ac69ab25069307dc6ade79f3816e414cce95b4da166a115cde1
 url = "https://dl.google.com/go/go1.27.4.windows-amd64.zip"
 
 [[tools."go:golang.org/x/vuln/cmd/govulncheck"]]
-version = "1.8.0"
+version = "1.10.0"
 backend = "go:golang.org/x/vuln/cmd/govulncheck"
-specifiers = ["1.8.0"]
+specifiers = ["v1.10.0"]
 
 [[tools.jq]]
 version = "1.8.2"
@@ -248,10 +255,10 @@ checksum = "sha256:e2edda75bfb089654705cf65a13b58933bfd5f57148e8ebda916f58a2474f
 url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-win-x64.zip"
 
 [[tools."npm:renovate"]]
-version = "44.255.2"
-aube = { path = ".mise/locks/npm-renovate/44.255.2~aa673d8d", digest = "sha256:42058f2c574e5f2eaf6076203fd7c96ef8c85738a5be0ecdc8ba1ac90a1ee6d1" }
+version = "44.264.1"
+aube = { path = ".mise/locks/npm-renovate/44.264.1~aa673d8d", digest = "sha256:e70b5b40974841f564bf41387b96b123792ab477f5cf5245b608e65197101eac" }
 backend = "npm:renovate"
-specifiers = ["44.255.2"]
+specifiers = ["44.264.1"]
 
 [tools."npm:renovate".options]
 trust_policy_excludes = '["@yarnpkg/libzip@3.2.2"]'
