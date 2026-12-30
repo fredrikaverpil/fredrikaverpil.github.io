@@ -3,7 +3,7 @@ lockfile = true
 minimum_release_age = "3d"
 
 [tools]
-go = "1.27.4"
+go = "1.27.5"
 "github:Pagefind/pagefind" = "v1.6.0"
 "github:wjdp/htmltest" = "0.17.0"
 "go:golang.org/x/vuln/cmd/govulncheck" = "v1.10.0"
