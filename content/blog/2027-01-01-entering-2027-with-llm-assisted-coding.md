@@ -258,5 +258,5 @@ offerings. And for Mistral, I hope they will find their segment to shine in;
 perhaps in local, private compute - even on modest hardware.
 
 Encryption seems to become an important topic this year. Don't forget to prime
-your `AGENTS.md` or `CLAUDE.md` (example
+your `AGENTS.md`, `GEMINI.md` or `CLAUDE.md` (example
 [here](https://github.com/fredrikaverpil/dotfiles/blob/c0becc2797547f3b0d20b97b7b3d700cfc8d77c3/stow/shared/.claude/CLAUDE.md?plain=1#L168-L210)).
