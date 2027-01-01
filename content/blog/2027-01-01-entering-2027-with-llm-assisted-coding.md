@@ -170,10 +170,11 @@ explore this during the coming year.
 For example, you could argue that an LLM can nowadays do a better job than
 humans at determining how safe it is to merge a dependency update, as it can
 very quickly go over all code changes in addition to reading related discussions
-and the release notes/changelog. Perhaps all you as a human reviewer would do is
-read the report. The big question is what it takes for an agent to read this
-report and assess whether the update can be shipped without pinging a human
-about it first.
+and the release notes/changelog (like with
+[this skill](https://github.com/fredrikaverpil/dotfiles/blob/c0becc2797547f3b0d20b97b7b3d700cfc8d77c3/stow/shared/.claude/skills/dependabot-review/SKILL.md)).
+Perhaps all you as a human reviewer would do is read the report. The big
+question is what it takes for an agent to read this report and assess whether
+the update can be shipped without pinging a human about it first.
 
 Another example of classification could be on-call or incident management where
 you often struggle with signal vs noise. If an incident can confidently be
