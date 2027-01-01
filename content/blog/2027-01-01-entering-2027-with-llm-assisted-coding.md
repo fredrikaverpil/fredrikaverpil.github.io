@@ -48,27 +48,19 @@ pre-LLMs). For me, it is enough that I get interrupted ad-hoc by colleagues or
 meetings at work to make it take some time to get back into the flow.
 
 Running multiple LLM chat sessions is like a multiplier to this context
-switching problem. I could have probably dealt better with this in my younger
-days, but my brain gets completely fried by this kind of multitasking and I
+switching problem. I could have probably dealt better with this as a "young
+gun", but my brain gets completely fried by this kind of multitasking and I
 think it does real harm to you. It is no fun to come home to your family after
 work and feel like your brain just wants to check out and go to sleep.
 
-That said, I rarely get to finish work in one project fully, using a single
-agent session, before I move on to the next task. Just like how I was unable to
-work like that pre-LLMs. Instead, I might have to reprioritize and tend to
-something more important (and switch context). However, I consciously _want_ to
+I consciously strive towards
 "[stop starting and start finishing](https://www.youtube.com/watch?v=7xt94qAcSp8)",
-whenever possible. I want to limit this context switching to a minimum. I
-actively try hard not to have several agents running in different projects at
-the same time, as it gets very hard to respond to inquiries from agents in
-different projects and steer them with full control. Running multiple agents for
-the same task, however, is totally fine.
+whenever possible. I _want_ to limit the context switching to a minimum for both
+myself and my colleagues.
 
 Despite this deliberate "slowdown" of what could have been with an agent swarm,
-I have felt many times that I would have never been able to deliver the amount
-of value in the given timeframe without the LLM's help - but at the same time
-felt really good about understanding what I was shipping and the decisions made
-along the way.
+I often feel very good about me and my colleagues understanding what we are
+shipping and the decisions made along the way.
 
 ### Loop engineering
 
@@ -80,6 +72,10 @@ testable/verifyable code and
 "[self review](https://github.com/fredrikaverpil/dotfiles/blob/c0becc2797547f3b0d20b97b7b3d700cfc8d77c3/stow/shared/.claude/skills/self-review/SKILL.md)"
 as well as asking other models for a
 "[second opinion](https://github.com/fredrikaverpil/dotfiles/blob/c0becc2797547f3b0d20b97b7b3d700cfc8d77c3/stow/shared/.claude/skills/second-opinion/SKILL.md)".
+
+I use a skill I've called
+[plan-loop](https://github.com/fredrikaverpil/dotfiles/blob/c0becc2797547f3b0d20b97b7b3d700cfc8d77c3/stow/shared/.claude/skills/plan-loop/SKILL.md)
+to manage my loop engineering.
 
 #### Limiting the slop cannon
 
@@ -104,17 +100,36 @@ I want colleagues to do the same.
 
 I limit each step of the plan (each iteration of the loop) to around 200k tokens
 (or ~20% of a 1M context window), most often completing a step in each
-iteration,
-[using a skill of mine](https://github.com/fredrikaverpil/dotfiles/blob/c0becc2797547f3b0d20b97b7b3d700cfc8d77c3/stow/shared/.claude/skills/plan-loop/SKILL.md).
-This seems to keep the LLM aware of the big picture but more focused on the task
-at hand and very good at raising questions and discussing approaches before
-starting the work for the given iteration.
+iteration, using the "plan-loop" skill. This seems to keep the LLM aware of the
+big picture but more focused on the task at hand and very good at raising
+questions and discussing approaches before starting the work for the given
+iteration.
 
 I think I get better quality out of the model this way in comparison to relying
 on context compaction (where I have no control over what the LLM decides to pass
 on to the next session). Especially since I have the agent edit and add to the
 markdown plan when milestones are reached or important findings are made which
 could potentially also change the overall plan.
+
+#### Hitting the prompt cache
+
+Keeping each step in the plan small (and below 200k tokens), keeping my
+markdown plan up to date and staying focused in one chat session increases the
+chance I have of hitting the prompt cache. Cache hits come with a massive 90–95%
+discount on input tokens, while a cache miss not only loses that discount. It
+often carries a ~25% cache-write surcharge on top of base input pricing to
+re-cache the whole conversation prefix. Depending on your model vendor, license
+or setup, the prompt cache might only live for 5 minutes or up to an hour.
+
+The idea is that I can come back after a meeting, after lunch or the next
+morning without paying to re-process a huge cold session. Instead, I can just
+hit `/clear` and run `/plan-loop let's continue with feature x`. This has saved
+me a lot of usage quota (and real money on API usage) and has given me a lot of
+value back from the $20/mo Claude/Gemini subscriptions.
+
+Note that the harnesses don't know out of the box when the context of the
+session hits 200k tokens, but you can build plugins to make them aware. Mine can
+be found in [my dotfiles repo](https://github.com/fredrikaverpil/dotfiles).
 
 ### Worries on removing the HITL (ranting)
 
