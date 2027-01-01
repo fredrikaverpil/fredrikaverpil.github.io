@@ -21,14 +21,15 @@ where you take accountability for your work.
 
 This might come across as extreme to some, but I rarely write my own code
 anymore and in _some_ cases I just skim over the written code, to see it was
-written in a way that fits my expectations. Instead, I steer the agent using
-elaborate skill-based workflows, instructions and clear requirements along with
-methods to verify or test the implementation, often one step at a time. The
-workflows have been built over time from personal experience and company or
+written in a way that fits my expectations. That only works because I steer the
+agent using elaborate skill-based workflows, instructions and clear requirements
+along with methods to verify or test the implementation, often one step at a
+time. The workflows have been built over time from personal experience and company or
 peer expectations, while I ground the direction itself in architectural
-reasoning, RFCs, ADRs, deep product understanding and a sense of priorities.
+reasoning, RFCs, ADRs, security, ethics, deep product understanding and a sense
+of priorities.
 
-Don't get me wrong, the LLM knows more than me but it doesn't always know how
+Don't get me wrong, the LLM knows more than me, but it doesn't always know how
 its knowledge should be _applied_. That's my job.
 
 LLMs have without a doubt made me 5-10x more efficient as a software engineer.
@@ -248,7 +249,7 @@ coming out from them during 2027.
 We are clearly past LLMs being "just a word completion engine". In 2027 we will
 likely see more reckless actors taking the human out of the loop entirely in
 favor of massive impact. It is a competitive race in their minds and a way to
-stay relevant.
+stay relevant. I just hope HITL doesn't become a controversial stance this year.
 
 I am very bullish on Google in general (being a Go backend engineer and all).
 Even more so now, and I'm hopeful for the future with them and their LLM
