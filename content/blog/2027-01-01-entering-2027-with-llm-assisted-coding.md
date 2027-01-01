@@ -239,11 +239,9 @@ every line of code changed or discuss an issue commented on in detail".
 
 Mistral does not seem to have published anything public about their internal
 code-review process or engineering guardrails (unlike Anthropic's post on
-redesigning source control, or Google's
-[Critique](https://abseil.io/resources/swe-book/html/ch19.html) code-review
-documentation and Cloud Next disclosures). I look forward to understanding
-better how they conduct their business as well as seeing more powerful models
-coming out from them during 2027.
+redesigning source control, or Google's Cloud Next disclosures). I look forward
+to understanding better how they conduct their business as well as seeing more
+powerful models coming out from them during 2027.
 
 ## Closing comments
 
