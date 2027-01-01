@@ -24,10 +24,10 @@ anymore and in _some_ cases I just skim over the written code, to see it was
 written in a way that fits my expectations. That only works because I steer the
 agent using elaborate skill-based workflows, instructions and clear requirements
 along with methods to verify or test the implementation, often one step at a
-time. The workflows have been built over time from personal experience and company or
-peer expectations, while I ground the direction itself in architectural
-reasoning, RFCs, ADRs, security, ethics, deep product understanding and a sense
-of priorities.
+time. The workflows have been built over time from personal experience and
+company or peer expectations, while I ground the direction itself in
+architectural reasoning, RFCs, ADRs, security, ethics, deep product
+understanding and a sense of priorities.
 
 Don't get me wrong, the LLM knows more than me, but it doesn't always know how
 its knowledge should be _applied_. That's my job.
@@ -200,7 +200,7 @@ about allowing Claude to kill in some circumstances.
 As a European, [Mistral models](https://docs.mistral.ai/models) are very
 interesting of course, due to how Mistral is very much into open weights, local
 models and respects EU privacy laws. But their models (or harness) are just not
-on par with the frontier models (yet, I hope). I have therefore looked towards
+on par with the frontier models yet. I have therefore looked towards
 Google, who have always been in the back of my mind as "cooking" and I have just
 been waiting for them to pick up speed.
 
