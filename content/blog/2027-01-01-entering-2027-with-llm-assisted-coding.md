@@ -19,13 +19,14 @@ LLM-assisted software engineering in general. I don't believe in the hype around
 "software factories" as a long-term way to do responsible software engineering
 where you take accountability for your work.
 
-I rarely write my own code anymore and in _some_ cases I just skim over the
-written code, to see it was written in a way that fits my expectations. I
-steer the agent using elaborate skill-based workflows, instructions and clear
-requirements (on what I want) along with methods to verify or test the
-implementation. Often by taking one step at a time. These instructions have been
-built over time, are based off personal experience, company and peer
-expectations as well as deep product understanding and sense of priorities.
+This might come across as extreme to some, but I rarely write my own code
+anymore and in _some_ cases I just skim over the written code, to see it was
+written in a way that fits my expectations. Instead, I steer the agent using
+elaborate skill-based workflows, instructions and clear requirements along with
+methods to verify or test the implementation, often one step at a time. The
+workflows have been built over time from personal experience and company or
+peer expectations, while I ground the direction itself in architectural
+reasoning, RFCs, ADRs, deep product understanding and a sense of priorities.
 
 Don't get me wrong, the LLM knows more than me but it doesn't always know how
 its knowledge should be _applied_. That's my job.
