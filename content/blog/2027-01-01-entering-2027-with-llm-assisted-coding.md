@@ -195,11 +195,12 @@ An employee also recently made
 [scary statements](https://news.ycombinator.com/item?id=51079241)
 about allowing Claude to kill in some circumstances.
 
-As a European, Mistral models are very interesting of course, due to how Mistral
-is very much into open weights, local models and respects EU privacy laws. But
-their models (or harness) are just not on par with the frontier models (yet, I
-hope). I have therefore looked towards Google, who have always been in the back
-of my mind as "cooking" and I have just been waiting for them to pick up speed.
+As a European, [Mistral models](https://docs.mistral.ai/models) are very
+interesting of course, due to how Mistral is very much into open weights, local
+models and respects EU privacy laws. But their models (or harness) are just not
+on par with the frontier models (yet, I hope). I have therefore looked towards
+Google, who have always been in the back of my mind as "cooking" and I have just
+been waiting for them to pick up speed.
 
 Lo and behold, it looks like not only their models (specifically Gemini 4 Neon)
 but also their Antigravity CLI harness is in really good shape. I have basically
