@@ -74,7 +74,10 @@ I work with the agent to record what I want to do, laundry-list style, in a
 markdown plan. References, links to relevant code and docs are added. I then
 have the agent work in iterations on this plan, step by step, with me in the
 loop, until the plan is completed. Key elements of each step includes writing
-testable/verifyable code.
+testable/verifyable code and
+"[self review](https://github.com/fredrikaverpil/dotfiles/blob/c0becc2797547f3b0d20b97b7b3d700cfc8d77c3/stow/shared/.claude/skills/self-review/SKILL.md)"
+as well as asking other models for a
+"[second opinion](https://github.com/fredrikaverpil/dotfiles/blob/c0becc2797547f3b0d20b97b7b3d700cfc8d77c3/stow/shared/.claude/skills/second-opinion/SKILL.md)".
 
 #### Limiting the slop cannon
 
