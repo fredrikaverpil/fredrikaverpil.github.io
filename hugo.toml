@@ -31,6 +31,10 @@ description = "Notes from a curiosity-driven engineer."
 
 # Featured Projects for Homepage
 [[params.projects]]
+name = "agyline"
+url = "https://github.com/fredrikaverpil/agyline"
+description = "Minimalistic Antigravity CLI status line"
+[[params.projects]]
 name = "claudeline"
 url = "https://github.com/fredrikaverpil/claudeline"
 description = "Minimalistic Claude Code status line"
