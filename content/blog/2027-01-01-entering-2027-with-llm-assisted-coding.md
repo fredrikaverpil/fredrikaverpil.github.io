@@ -125,7 +125,11 @@ The idea is that I can come back after a meeting, after lunch or the next
 morning without paying to re-process a huge cold session. Instead, I can just
 hit `/clear` and run `/plan-loop let's continue with feature x`. This has saved
 me a lot of usage quota (and real money on API usage) and has given me a lot of
-value back from the $20/mo Claude/Gemini subscriptions.
+value back from the $20/mo Claude/Gemini subscriptions. My
+[custom statusline for Claude Code](https://github.com/fredrikaverpil/claudeline)
+also warns me about this, so I get a headsup. I'm planning on implementing
+something similar for
+[my custom statusline for Antigravity](https://github.com/fredrikaverpil/agyline).
 
 Note that the harnesses don't know out of the box when the context of the
 session hits 200k tokens, but you can build plugins to make them aware. Mine can
