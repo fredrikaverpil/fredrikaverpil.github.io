@@ -73,7 +73,8 @@ along the way.
 I work with the agent to record what I want to do, laundry-list style, in a
 markdown plan. References, links to relevant code and docs are added. I then
 have the agent work in iterations on this plan, step by step, with me in the
-loop, until the plan is completed.
+loop, until the plan is completed. Key elements of each step includes writing
+testable/verifyable code.
 
 #### Limiting the slop cannon
 
@@ -98,9 +99,11 @@ I want colleagues to do the same.
 
 I limit each step of the plan (each iteration of the loop) to around 200k tokens
 (or ~20% of a 1M context window), most often completing a step in each
-iteration. This seems to keep the LLM aware of the big picture but more focused
-on the task at hand and very good at raising questions and discussing approaches
-before starting the work for the given iteration.
+iteration,
+[using a skill of mine](https://github.com/fredrikaverpil/dotfiles/blob/c0becc2797547f3b0d20b97b7b3d700cfc8d77c3/stow/shared/.claude/skills/plan-loop/SKILL.md).
+This seems to keep the LLM aware of the big picture but more focused on the task
+at hand and very good at raising questions and discussing approaches before
+starting the work for the given iteration.
 
 I think I get better quality out of the model this way in comparison to relying
 on context compaction (where I have no control over what the LLM decides to pass
@@ -198,10 +201,15 @@ of my mind as "cooking" and I have just been waiting for them to pick up speed.
 Lo and behold, it looks like not only their models (specifically Gemini 4 Neon)
 but also their Antigravity CLI harness is in really good shape. I have basically
 replaced Anthropic's offering with Google's for my own personal use and I really
-like it. I pointed the Antigravity CLI to my existing skills and symlinked
-`~/.claude/CLAUDE.md` to `~/.gemini/GEMINI.md` with just a few tiny
-modifications. Their CLI is extremely similar to how Claude Code works and most
-slash commands are identical.
+like it. I
+[pointed](https://github.com/fredrikaverpil/dotfiles/blob/c0becc2797547f3b0d20b97b7b3d700cfc8d77c3/stow/shared/.gemini/config/skills.json)
+the Antigravity CLI to
+[my existing skills](https://github.com/fredrikaverpil/dotfiles/tree/c0becc2797547f3b0d20b97b7b3d700cfc8d77c3/stow/shared/.claude/skills)
+and symlinked
+[`~/.claude/CLAUDE.md`](https://github.com/fredrikaverpil/dotfiles/blob/c0becc2797547f3b0d20b97b7b3d700cfc8d77c3/stow/shared/.claude/CLAUDE.md)
+to `~/.gemini/GEMINI.md` with just a few tiny modifications. Their CLI is
+extremely similar to how Claude Code works and most slash commands are
+identical.
 
 Despite Google being Google, they have a different methodology than Anthropic.
 In short, Anthropic is treating its own organization as an aggressive live
